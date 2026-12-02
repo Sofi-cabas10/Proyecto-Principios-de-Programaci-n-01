@@ -545,5 +545,6 @@ def main():
 
     print("Fin del sistema Misión Órbita.")
 
-
-main()
+# Archivo del programa:
+if __name__ == "__main__":
+    main()
